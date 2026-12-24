@@ -1,0 +1,40 @@
+test_invalid (test_iett_tarama.TestParsePorts.test_invalid) ... ok
+test_list (test_iett_tarama.TestParsePorts.test_list) ... ok
+test_mixed (test_iett_tarama.TestParsePorts.test_mixed) ... ok
+test_range (test_iett_tarama.TestParsePorts.test_range) ... ok
+test_cidr (test_iett_tarama.TestParseTargets.test_cidr) ... ok
+test_dedupe_and_order (test_iett_tarama.TestParseTargets.test_dedupe_and_order) ... ok
+test_invalid (test_iett_tarama.TestParseTargets.test_invalid) ... ok
+test_range (test_iett_tarama.TestParseTargets.test_range) ... ok
+test_single_ip (test_iett_tarama.TestParseTargets.test_single_ip) ... ok
+test_closed_port (test_iett_tarama.TestScan.test_closed_port) ... /usr/local/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('0.0.0.0', 45192)>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_main_bad_input (test_iett_tarama.TestScan.test_main_bad_input) ... HATA: 'bogus' does not appear to be an IPv4 or IPv6 address
+ok
+test_main_end_to_end (test_iett_tarama.TestScan.test_main_end_to_end) ... ok
+test_open_port_detected (test_iett_tarama.TestScan.test_open_port_detected) ... ok
+test_scan_host (test_iett_tarama.TestScan.test_scan_host) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.210s
+
+OK
+[i] 1 hedef, 1 port taranıyor...
+
+========================================================
+   İETT BİLGİ İŞLEM — PC AĞ TARAMA ARACI v2.0
+========================================================
+
+Başlangıç      : 24.12.2026 03:34:39
+Taranan host   : 1
+Aktif host     : 1
+Toplam süre    : 0.0 sn
+--------------------------------------------------------
+IP              Durum   Ana bilgisayar adı      Açık portlar
+--------------------------------------------------------
+127.0.0.1       AKTİF   localhost               46733/bilinmiyor
+--------------------------------------------------------
+
+CSV raporu kaydedildi: /tmp/tmpwp6vhz7m.csv
