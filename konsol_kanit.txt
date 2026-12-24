@@ -1,0 +1,17 @@
+[i] 1 hedef, 4 port taranıyor...
+
+========================================================
+   İETT BİLGİ İŞLEM — PC AĞ TARAMA ARACI v2.0
+========================================================
+
+Başlangıç      : 24.12.2026 03:34:37
+Taranan host   : 1
+Aktif host     : 1
+Toplam süre    : 0.0 sn
+--------------------------------------------------------
+IP              Durum   Ana bilgisayar adı      Açık portlar
+--------------------------------------------------------
+127.0.0.1       AKTİF   localhost               8099/bilinmiyor
+--------------------------------------------------------
+
+CSV raporu kaydedildi: kanit_rapor.csv
