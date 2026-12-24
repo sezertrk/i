@@ -1,0 +1,2 @@
+# i
+iett pc tarama
